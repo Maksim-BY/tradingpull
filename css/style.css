@@ -1,0 +1,194 @@
+:root {
+    --white: #ffffff;
+    --orange: #e9ba00;
+    --green800: #cbdf17;
+    --btn-price: #84df17;
+}
+
+body {
+    font-family: tahoma, arial, sans-serif;
+    font-size: 12px;
+    color: var(--white);
+    background-image: url(/images/fon4.png);
+    background-attachment: fixed;
+    padding: 30px 6px 30px 6px;
+
+}
+
+.decor {
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.block {
+    padding: 10px 10px;
+    background-color: #00000030;
+    border-radius: 8px;
+}
+
+.upper {
+    color: var(--green800);
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.mb4 {
+    margin-bottom: 4px;
+}
+
+.mb10 {
+    margin-bottom: 10px;
+}
+
+.center {
+    text-align: center;
+}
+
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 460px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(92deg, #082541, #823843);
+}
+
+.info__img {
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.info__title {
+    text-align: center;
+    color: var(--green800);
+    line-height: 1;
+    font-size: clamp(28px, 8vw, 40px);
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.info__desc {
+    text-align: center;
+    color: var(--white);
+    padding: 6px 10px;
+    border-radius: 4px;
+    background-color: #583c66;
+    font-size: 14px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.btn-price {
+    border: none;
+    background-color: var(--btn-price);
+    margin-bottom: 4px;
+}
+
+.info__warning {
+    padding: 14px 0;
+    text-align: center;
+}
+
+.info__list {
+    list-style-type: decimal;
+    margin-left: 30px;
+}
+
+.info__title-block {
+    display: block;
+    text-align: center;
+    font-weight: 900;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.info__list-link {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    width: 100px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: #00000014;
+}
+
+.icon {
+    height: 40px;
+    margin: 0 auto;
+}
+
+.info__btn {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    background-color: #ffd700;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #707070;
+    padding: 4px;
+    text-align: center;
+}
+
+/* Аккордион */
+.accordion {
+    border-radius: 6px;
+    margin-bottom: 6px;
+    background-color: #00000014;
+}
+
+.accordion summary {
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+    /* Убираем стандартный треугольник браузера */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+/* Убираем стандартный маркер в Safari/Chrome */
+.accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Рисуем стрелку вниз */
+.accordion summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 1px solid #adadad;
+    border-bottom: 1px solid #adadad;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+    margin-left: 10px;
+}
+
+/* Поворачиваем стрелку вверх при открытии */
+.accordion[open] summary::after {
+    transform: rotate(-135deg);
+}
+
+.accordion-content {
+    padding: 0 16px 14px;
+    color: var(--white);
+    line-height: 1.3;
+}
