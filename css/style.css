@@ -7,9 +7,9 @@
 
 body {
     font-family: tahoma, arial, sans-serif;
-    font-size: 12px;
+    font-size: 14px;
     color: var(--white);
-    background-image: url(../images/fon4.png);
+    background-image: url(/images/fon4.png);
     background-attachment: fixed;
     padding: 30px 6px 30px 6px;
 
@@ -53,7 +53,7 @@ body {
     width: 100%;
     height: auto;
     margin: 0 auto;
-    padding: 20px;
+    padding: 20px 6px;
     border-radius: 10px;
     background: linear-gradient(92deg, #082541, #823843);
 }
@@ -61,7 +61,7 @@ body {
 .info__img {
     height: auto;
     border-radius: 6px;
-    margin-bottom: 10px;
+    margin: 0 auto;
 }
 
 .info__title {
@@ -104,7 +104,7 @@ body {
     display: block;
     text-align: center;
     font-weight: 900;
-    font-size: 14px;
+    font-size: 18px;
     margin-bottom: 6px;
 }
 
@@ -188,7 +188,7 @@ td {
 }
 
 .accordion-content {
-    padding: 0 16px 14px;
+    padding: 10px 12px;
     color: var(--white);
     line-height: 1.3;
 }
