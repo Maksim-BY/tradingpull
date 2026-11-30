@@ -110,8 +110,7 @@ body {
 
 .info__list-link {
     display: flex;
-    justify-content: center;
-    gap: 40px;
+    justify-content: space-between;
 }
 
 .link {
