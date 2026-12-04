@@ -2,7 +2,7 @@
     --white: #ffffff;
     --orange: #e9ba00;
     --green800: #cbdf17;
-    --btn-price: #84df17;
+    --btn-price: #ffb80e;
 }
 
 body {
@@ -85,6 +85,8 @@ body {
 }
 
 .btn-price {
+    color: #000;
+    font-weight: 900;
     border: none;
     background-color: var(--btn-price);
     margin-bottom: 4px;
